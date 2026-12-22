@@ -22,7 +22,7 @@
 </head>
 <body>
   <main>
-    <a class="back" href="./index.html">&larr; Yasal Belgeler</a>
+    <a class="back" href="./index.html">&larr; Yasal Belgeler ve 5651 Künye</a>
     <h1>Hesap ve Veri Silme</h1>
     <p class="meta">Uygulama: Çeyizce (Çeyizce: Sosyal Çeyiz Ağı) · Veri Sorumlusu: Ergiora (Bireysel Geliştirici) · Son güncelleme: 23.12.2026</p>
 
@@ -50,15 +50,15 @@
 
     <section>
       <h2>Hesap Silmeden Veri Silme</h2>
-      <p>Hesabınızı silmeden eklediğiniz ürünleri, notları ve yorumları uygulama içinden dilediğiniz zaman tek tek veya toplu olarak silebilirsiniz. Şikayet edilmemiş normal içerikler sildiğiniz anda aktif veritabanından kalıcı olarak kaldırılır.</p>
+      <p>Hesabınızı silmeden eklediğiniz ürünleri, notları ve yorumları uygulama içinden dilediğiniz zaman tek tek veya toplu olarak silebilirsiniz. Şikayet edilmemiş veya yasal kaldırma kararına konu olmamış normal içerikler sildiğiniz anda aktif veritabanından kalıcı olarak kaldırılır. Doğum tarihi bilgisi zaten hiçbir aşamada sunucuda saklanmaz.</p>
     </section>
 
     <section>
       <h2>Silinen ve Saklanan Veriler</h2>
       <ul>
-        <li><strong>Kalıcı Olarak Silinenler:</strong> Hesap ve profil bilgileriniz, düğün tarihi ve bütçe planınız, çeyiz listeniz, özel kategorileriniz, yazdığınız yorumlar, takip ilişkileriniz, engelleme kayıtlarınız ve gizlilik tercih kayıtlarınız 14 günlük kurtarma süresi sonunda aktif veritabanından kalıcı olarak silinir.</li>
+        <li><strong>Kalıcı Olarak Silinenler:</strong> Hesap ve profil bilgileriniz, düğün tarihi ve bütçe planınız, çeyiz listeniz, özel kategorileriniz, yazdığınız yorumlar, takip ilişkileriniz, engelleme kayıtlarınız, yaş onay zaman damganız ve gizlilik tercih kayıtlarınız 14 günlük kurtarma süresi sonunda aktif veritabanından kalıcı olarak silinir.</li>
         <li><strong>Teknik Sistem Yedekleri:</strong> Altyapı sağlayıcısının (Supabase) otomatik sistem yedeklerinden ise periyodik imha döngüleri (7–30 gün) kapsamında otomatik olarak temizlenir.</li>
-        <li><strong>İstisna (Topluluk Güvenliği ve Adli Yükümlülük — En Fazla 2 Yıl):</strong> Yalnızca başka bir kullanıcı tarafından şikayet edilmiş yorum, ürün veya hesaplarda; 5651 sayılı Kanun, Türk Ceza Kanunu ve KVKK m. 5/2-ç ile m. 5/2-e kapsamında kötüye kullanım incelemesi ve yetkili adli makam (savcılık/bilişim suçları) taleplerine yanıt verebilmek amacıyla, şikayet anındaki içerik kopyası ile temel hesap/iletişim kaydı (kullanıcı kimliği, kullanıcı adı, kayıtlı e-posta ve UTC zaman damgası) normal uygulama erişiminden tamamen izole moderasyon kayıtlarında <strong>en fazla 2 yıl</strong> süreyle saklanır ve süre sonunda otomatik olarak kalıcı silinir (resmi bir adli muhafaza talebi bulunmadıkça). Şikayet edilmemiş normal hesaplarda hiçbir kayıt tutulmaz; geçici dondurma yapılmaz.</li>
+        <li><strong>İstisna (5651 İşlem Kayıtları, Topluluk Güvenliği ve Adli Yükümlülük — En Fazla 2 Yıl):</strong> 5651 sayılı Kanun, Türk Ceza Kanunu ve KVKK m. 5/2-ç ile m. 5/2-e kapsamında; (a) kayıt, giriş, herkese açık paylaşım ve yorum işlemlerine ait izole işlem/IP kayıtları (<code>audit_logs</code>, hesap silindiğinde kullanıcı bağlantısı kesilir) ile (b) başka bir kullanıcı tarafından şikayet edilmiş veya yasal kaldırma kararına konu olmuş yorum, ürün veya hesaplara ait işlem anı içerik kopyası, temel hesap/iletişim kaydı ve <strong>SHA-256 bütünlük özeti</strong> normal uygulama erişiminden tamamen izole moderasyon arşivinde <strong>en fazla 2 yıl</strong> süreyle saklanır ve süre sonunda otomatik olarak kalıcı silinir (resmi bir adli muhafaza talebi bulunmadıkça). Bunların dışında geçici dondurma yapılmaz; tüm kişisel veriler kalıcı olarak silinir.</li>
       </ul>
     </section>
 
