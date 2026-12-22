@@ -46,13 +46,14 @@
 
     <section>
       <h2>3. Üçüncü Taraf Hizmetler ve Veri Paylaşımı</h2>
-      <p>Çeyizce aşağıdaki altyapı hizmetlerini yalnızca uygulamanın çalışması için kullanır; üçüncü taraf reklam ağı veya davranışsal takip/analitik SDK'sı barındırmaz:</p>
+      <p>Çeyizce aşağıdaki altyapı ve reklam hizmetlerini kullanır:</p>
       <ul>
         <li><strong>Supabase:</strong> Kimlik doğrulama ve veritabanı barındırma (verileriniz HTTPS/TLS şifrelemesiyle aktarılır ve Satır Bazlı Güvenlik / RLS kurallarıyla korunur).</li>
         <li><strong>Google Sign-In (İsteğe Bağlı):</strong> Google ile giriş yapmayı seçtiğinizde temel kimlik doğrulama belirteci ve profil bilgileriniz alınır.</li>
+        <li><strong>Google AdMob (Reklam Sunumu):</strong> Uygulamayı ücretsiz sunabilmek için Google AdMob üzerinden reklam gösterilir. AdMob, reklam sunumu ve dolandırıcılık önleme amacıyla cihaz reklam kimliği (Android Advertising ID / AAID), genel cihaz bilgileri ve reklam etkileşim verilerini işleyebilir. Cihazınızın Android ayarlarından <em>Reklam Kişiselleştirmeyi</em> dilediğiniz zaman kapatabilir veya reklam kimliğinizi sıfırlayabilirsiniz.</li>
       </ul>
-      <p><strong>Yurt Dışı Sunucu ve KVKK Bilgilendirmesi:</strong> Altyapı hizmetleri (Supabase ve isteğe bağlı Google ile Giriş) kapsamında verileriniz güvenli şekilde yurt dışındaki (<strong>Avrupa Birliği / Frankfurt</strong>) sunucularda barındırılmakta ve şifreli bağlantılarla aktarılmaktadır. Excel dışa aktarma işlemi tamamen cihazınızda gerçekleşir.</p>
-      <div class="box">Kişisel verileriniz <strong>asla</strong> üçüncü taraflara satılmaz ve reklam ağlarıyla paylaşılmaz.</div>
+      <p><strong>Yurt Dışı Sunucu ve KVKK Bilgilendirmesi:</strong> Altyapı hizmetleri (Supabase, Google Sign-In ve Google AdMob) kapsamında verileriniz güvenli şekilde yurt dışındaki (<strong>Avrupa Birliği / Frankfurt</strong> ve ilgili Google sunucuları) altyapılarda işlenmekte ve şifreli bağlantılarla aktarılmaktadır. Excel dışa aktarma işlemi tamamen cihazınızda gerçekleşir.</p>
+      <div class="box">Kişisel verileriniz geliştirici tarafından <strong>asla</strong> üçüncü taraflara satılmaz.</div>
     </section>
 
     <section>
@@ -67,7 +68,8 @@
         <li>Hesap silme talebi verildiğinde hesabınız hemen pasife alınır ve eş bağlantınız ayrılır.</li>
         <li>Yanlışlıkla silmeye karşı <strong>14 günlük kurtarma süresi</strong> tanınır.</li>
         <li>14 gün içinde yeniden giriş yapılmazsa hesabınız, çeyiz listeniz, yorumlarınız, takipleriniz ve ilişkili tüm kişisel verileriniz kalıcı olarak silinir.</li>
-        <li><strong>Hesap Silmeden Veri Silme:</strong> Hesabınızı silmeden eklediğiniz ürünleri, notları ve yorumları uygulama içinden dilediğiniz zaman silebilirsiniz.</li>
+        <li><strong>Hesap Silmeden Veri Silme:</strong> Hesabınızı silmeden eklediğiniz ürünleri, notları ve yorumları uygulama içinden dilediğiniz zaman silebilirsiniz. Şikayet edilmemiş normal içerikler sildiğiniz anda veritabanından kalıcı olarak kaldırılır.</li>
+        <li><strong>Topluluk Güvenliği ve Moderasyon İstisnası:</strong> Başka bir kullanıcı tarafından şikayet edilen yorum veya ürünlerde, kötüye kullanımın incelenmesi ve yasal yükümlülüklerin yerine getirilebilmesi amacıyla şikayet anındaki içerik kopyası yalnızca moderasyon kayıtlarında sınırlı olarak saklanabilir.</li>
       </ul>
     </section>
 
